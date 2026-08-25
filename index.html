@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Filtry Cafe — Warsaw's first speciality café, since 2007</title>
+<meta name="description" content="Filtry Dobra Kawa — a small, warm speciality café on Niemcewicza 3 in Warsaw's Stara Ochota. Craft espresso, hand brews, matcha and cake since 2007.">
+<meta name="theme-color" content="#141110">
+<meta property="og:title" content="Filtry Cafe — Warsaw's first speciality café">
+<meta property="og:description" content="Craft espresso, hand brews, matcha and cake on Niemcewicza 3, Stara Ochota. Open since 2007.">
+<meta property="og:image" content="assets/img/hero-window.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-window.jpg" as="image">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6C50 6 18 44 18 64a32 32 0 1 0 64 0C82 44 50 6 50 6Z' fill='%23e8a33d'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Filtry Cafe",
+  "alternateName": "Cafe Filtry Dobra Kawa",
+  "description": "Warsaw's first speciality cafe — craft espresso, hand brews, matcha and cake in Stara Ochota since 2007.",
+  "image": "assets/img/hero-window.jpg",
+  "telephone": "+48783670182",
+  "priceRange": "zl 20-40",
+  "servesCuisine": "Coffee",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Juliana Ursyna Niemcewicza 3",
+    "postalCode": "02-022",
+    "addressLocality": "Warszawa",
+    "addressCountry": "PL"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 52.2204761, "longitude": 20.9885493 },
+  "hasMap": "https://maps.app.goo.gl/BP5w5bQbhf6psGux9",
+  "sameAs": [
+    "https://www.instagram.com/filtrydobrakawa/",
+    "https://www.facebook.com/filtry.dobrakawa/"
+  ],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "1090" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "20:00" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="loader__drop" viewBox="0 0 120 150" aria-hidden="true">
+      <defs>
+        <clipPath id="dropClip">
+          <path d="M60 4C60 4 14 58 14 90a46 46 0 1 0 92 0C106 58 60 4 60 4Z"/>
+        </clipPath>
+      </defs>
+      <path class="loader__dropOutline" d="M60 4C60 4 14 58 14 90a46 46 0 1 0 92 0C106 58 60 4 60 4Z"/>
+      <g clip-path="url(#dropClip)">
+        <rect class="loader__fill" id="loaderFill" x="0" y="150" width="120" height="150"/>
+      </g>
+    </svg>
+    <div class="loader__word" id="loaderWord">
+      <span>F</span><span>I</span><span>L</span><span>T</span><span>R</span><span>Y</span>
+    </div>
+    <div class="loader__meta">
+      <span class="loader__tag">Warsaw · Ochota · est. 2007</span>
+      <span class="loader__pct" id="loaderPct">0</span>
+    </div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+  </div>
+  <div class="loader__curtain"></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span><span class="cursor__label"></span></div>
+<div class="scrollbar" aria-hidden="true"><i id="scrollProgress"></i></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" data-cursor="home">
+    <svg class="nav__drop" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6C50 6 18 44 18 64a32 32 0 1 0 64 0C82 44 50 6 50 6Z"/></svg>
+    <span class="nav__name">Filtry</span>
+    <span class="nav__sub">dobra kawa</span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#story" data-label="Story"><span>Story</span></a>
+    <a href="#craft" data-label="Craft"><span>Craft</span></a>
+    <a href="#menu" data-label="Menu"><span>Menu</span></a>
+    <a href="#gallery" data-label="Gallery"><span>Gallery</span></a>
+    <a href="#visit" data-label="Visit"><span>Visit</span></a>
+  </nav>
+  <div class="nav__right">
+    <span class="status" id="statusPill"><i></i><b id="statusText">Checking…</b></span>
+    <a class="btn btn--sm magnetic" href="tel:+48783670182" data-cursor="call">Call us</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="sheet" id="sheet" aria-hidden="true">
+  <nav class="sheet__nav">
+    <a href="#story"><em>01</em> Story</a>
+    <a href="#craft"><em>02</em> Craft</a>
+    <a href="#menu"><em>03</em> Menu</a>
+    <a href="#gallery"><em>04</em> Gallery</a>
+    <a href="#visit"><em>05</em> Visit</a>
+  </nav>
+  <div class="sheet__foot">
+    <p>Juliana Ursyna Niemcewicza 3<br>02-022 Warszawa</p>
+    <a href="tel:+48783670182">+48 783 670 182</a>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__stage" id="heroStage">
+    <figure class="hero__slide is-active" data-img="hero-window"></figure>
+    <figure class="hero__slide" data-img="hero-bar"></figure>
+    <figure class="hero__slide" data-img="hero-latte"></figure>
+    <figure class="hero__slide" data-img="int-glow"></figure>
+  </div>
+  <div class="hero__veil"></div>
+  <div class="steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow reveal-up">
+      <span class="dot"></span> First speciality café in Warsaw
+    </p>
+    <h1 class="hero__title" data-split>Filtry</h1>
+    <p class="hero__lede reveal-up" data-delay="1">
+      A small, warm room on Niemcewicza 3 where Stara Ochota comes for craft espresso,
+      slow hand brews, loud matcha and very good cake. Pouring since 2007.
+    </p>
+    <div class="hero__actions reveal-up" data-delay="2">
+      <a class="btn magnetic" href="#menu" data-cursor="see menu">See the menu</a>
+      <a class="btn btn--ghost magnetic" href="https://maps.app.goo.gl/BP5w5bQbhf6psGux9" target="_blank" rel="noopener" data-cursor="open map">Find us ↗</a>
+    </div>
+  </div>
+
+  <div class="hero__rail">
+    <div class="hero__meta">
+      <b id="ratingNum">4.7</b><span class="stars" aria-hidden="true">★★★★★</span>
+      <small>1,090 Google reviews</small>
+    </div>
+    <div class="hero__dots" id="heroDots"></div>
+  </div>
+
+  <a class="scrollcue" href="#story" aria-label="Scroll down"><i></i><span>scroll</span></a>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track" id="tickerTrack">
+    <span>Speciality since 2007</span><b>✳</b>
+    <span>Hand brews &amp; espresso</span><b>✳</b>
+    <span>Stara Ochota, Warszawa</span><b>✳</b>
+    <span>Cake baked local</span><b>✳</b>
+    <span>Dogs welcome</span><b>✳</b>
+    <span>Good for laptops</span><b>✳</b>
+  </div>
+</div>
+
+<!-- ============ STORY ============ -->
+<section class="story" id="story">
+  <div class="wrap story__grid">
+    <div class="story__media">
+      <figure class="pfig pfig--a" data-parallax="-40"><img data-src="ext-window" alt="The Filtry Cafe window on Niemcewicza, lit from inside"></figure>
+      <figure class="pfig pfig--b" data-parallax="70"><img data-src="det-beans" alt="Bags of speciality coffee on the shelf at Filtry"></figure>
+      <figure class="pfig pfig--c" data-parallax="20"><img data-src="int-flowers" alt="Chalkboard wall and pendant lamps inside Filtry Cafe"></figure>
+      <div class="badge badge--float" data-parallax="-90">
+        <em>Est.</em><b>2007</b>
+      </div>
+    </div>
+
+    <div class="story__copy">
+      <p class="kicker reveal-up">01 — The room</p>
+      <h2 class="h2" data-split-words>A filter, a window, and eighteen years of regulars.</h2>
+      <p class="lede reveal-up" data-delay="1">
+        Filtry takes its name from the old Warsaw waterworks around the corner — the
+        <em>filtry</em> that have quietly cleaned the city's water since 1886. The café has been
+        doing something similar for coffee since 2007: nothing loud, nothing fussy, just
+        everything passed through carefully before it reaches you.
+      </p>
+      <p class="reveal-up" data-delay="2">
+        Chalkboard walls, cream dome lamps, a long window bench that catches the afternoon,
+        and a shelf of beans from roasters like Square Mile, Hard Beans and The Barn.
+        Compact enough that the barista remembers your order; open enough that you can sit
+        with a laptop all morning and nobody minds.
+      </p>
+
+      <div class="stats" id="stats">
+        <div class="stat"><b data-count="2007" data-plain>2007</b><span>Opened</span></div>
+        <div class="stat"><b data-count="4.7" data-dec="1">0</b><span>Google rating</span></div>
+        <div class="stat"><b data-count="1090" data-suffix="+">0</b><span>Reviews</span></div>
+        <div class="stat"><b data-count="18" data-suffix=" yrs">0</b><span>Pouring</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CRAFT (sticky sequence) ============ -->
+<section class="craft" id="craft">
+  <div class="craft__sticky">
+    <div class="craft__visual">
+      <figure class="craft__img is-on" data-step="0"><img data-src="det-beans" alt="Speciality coffee bags on the retail shelf"></figure>
+      <figure class="craft__img" data-step="1"><img data-src="cof-pourover" alt="A hand brew being poured at Filtry"></figure>
+      <figure class="craft__img" data-step="2"><img data-src="cof-rosetta" alt="A rosetta poured into a dark cup"></figure>
+      <figure class="craft__img" data-step="3"><img data-src="food-carrot" alt="A slice of carrot cake on a blue plate"></figure>
+      <div class="craft__num"><span id="craftNum">01</span><i>/04</i></div>
+    </div>
+    <div class="craft__steps">
+      <p class="kicker">02 — The pour</p>
+      <article class="craft__step is-on" data-step="0">
+        <h3>The bean</h3>
+        <p>Rotating single origins from European speciality roasters, bought in small
+        amounts so the bag on the shelf is the bag in your cup. Ask what's open — they'll tell you
+        the farm, the process, and whether it's worth the extra four minutes.</p>
+      </article>
+      <article class="craft__step" data-step="1">
+        <h3>The brew</h3>
+        <p>V60, Chemex, batch. Filter coffee is the whole point of the name — served black,
+        in a glass, with water on the side, and no apology for how light it looks.</p>
+      </article>
+      <article class="craft__step" data-step="2">
+        <h3>The cup</h3>
+        <p>Flat white, cortado, cappuccino, tonic espresso when it's warm out. Matcha lattes
+        with plant milk have quietly become the second reason people come.</p>
+      </article>
+      <article class="craft__step" data-step="3">
+        <h3>The cake</h3>
+        <p>Baked locally, changed constantly, gone by evening. Carrot cake and cheesecake are
+        the ones people write reviews about — fifty-four of them mention cake by name.</p>
+      </article>
+      <div class="craft__prog"><i id="craftProg"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <header class="sechead">
+      <p class="kicker reveal-up">03 — On the board</p>
+      <h2 class="h2" data-split-words>What's usually up on the wall.</h2>
+      <p class="lede reveal-up" data-delay="1">The board changes with the season and whatever the roaster sent.
+      These are the regulars — the drinks people actually order and photograph.</p>
+    </header>
+
+    <div class="menu__tabs" role="tablist" aria-label="Menu sections" id="menuTabs">
+      <button class="is-on" role="tab" id="tab-espresso" aria-controls="panel-espresso" aria-selected="true" data-tab="espresso">Espresso bar</button>
+      <button role="tab" id="tab-brew" aria-controls="panel-brew" aria-selected="false" tabindex="-1" data-tab="brew">Brew bar</button>
+      <button role="tab" id="tab-green" aria-controls="panel-green" aria-selected="false" tabindex="-1" data-tab="green">Matcha &amp; tea</button>
+      <button role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1" data-tab="sweet">Sweet</button>
+      <i class="menu__ink" id="menuInk"></i>
+    </div>
+
+    <div class="menu__panels">
+      <div class="menu__panel is-on" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso" data-panel="espresso">
+        <ul class="menulist">
+          <li><h3>Flat White</h3><p>Double ristretto, steamed to velvet. The house benchmark and the most-ordered thing on the board.</p></li>
+          <li><h3>Espresso</h3><p>Served in the red cup, with a glass of water, no sugar offered unless you ask.</p></li>
+          <li><h3>Cappuccino</h3><p>Classic ratio, a proper dome of foam, dusted only if you want it.</p></li>
+          <li><h3>Americano</h3><p>Long, black, unhurried. The laptop drink.</p></li>
+          <li><h3>Tonic Espresso</h3><p>Summer regular — a shot dropped over ice and tonic, bitter and bright.</p></li>
+          <li><h3>Spiced Latte</h3><p>Cold-weather special. Warm spice, no syrup shortcuts.</p></li>
+        </ul>
+        <figure class="menu__shot"><img data-src="cof-red" alt="A cappuccino in a red cup beside a plate at Filtry"></figure>
+      </div>
+
+      <div class="menu__panel" role="tabpanel" id="panel-brew" aria-labelledby="tab-brew" data-panel="brew">
+        <ul class="menulist">
+          <li><h3>Filter Coffee</h3><p>The namesake. Batch-brewed from whatever single origin is open that day.</p></li>
+          <li><h3>Hand Brew</h3><p>Made to order on the bar — pick the bean, wait four minutes, drink it slowly.</p></li>
+          <li><h3>Cold Brew</h3><p>Steeped long, poured over ice, clean and low-acid.</p></li>
+          <li><h3>Beans to take home</h3><p>Whole bags from European speciality roasters — Square Mile, Hard Beans, The Barn and friends.</p></li>
+        </ul>
+        <figure class="menu__shot"><img data-src="cof-pourover" alt="A hand brew in a glass server on the bar"></figure>
+      </div>
+
+      <div class="menu__panel" role="tabpanel" id="panel-green" aria-labelledby="tab-green" data-panel="green">
+        <ul class="menulist">
+          <li><h3>Matcha Latte</h3><p>With plant milk as standard. Whisked properly, poured with art, unreasonably green.</p></li>
+          <li><h3>Orange Matcha</h3><p>Matcha over fresh orange juice. Divisive, then addictive.</p></li>
+          <li><h3>Tea selection</h3><p>Loose leaf, a full pot, and one of the three things Google reviewers call out by name.</p></li>
+          <li><h3>Homemade winter tea</h3><p>Citrus, spice, hot glass, cold Warsaw afternoon.</p></li>
+        </ul>
+        <figure class="menu__shot"><img data-src="matcha-art" alt="A matcha latte with latte art in a dark cup"></figure>
+      </div>
+
+      <div class="menu__panel" role="tabpanel" id="panel-sweet" aria-labelledby="tab-sweet" data-panel="sweet">
+        <ul class="menulist">
+          <li><h3>Carrot Cake</h3><p>The one that shows up in the photos. Thick cream cheese layer, walnut, blue plate.</p></li>
+          <li><h3>Cheesecake</h3><p>Often with fresh berries on top. Ask what came in this morning.</p></li>
+          <li><h3>Cinnamon Bun</h3><p>Warmed on request. Best before eleven.</p></li>
+          <li><h3>Seasonal tarts</h3><p>Raspberry, lemon, whatever the local baker felt like. Sold until they're gone.</p></li>
+          <li><h3>Sandwiches &amp; quick bites</h3><p>Vegan and vegetarian options always on the counter.</p></li>
+        </ul>
+        <figure class="menu__shot"><img data-src="food-carrot" alt="A slice of carrot cake on a decorated blue plate"></figure>
+      </div>
+    </div>
+
+    <p class="menu__note reveal-up">
+      No prices printed here on purpose — the board is the source of truth.
+      Google puts most people at <b>zł 20–40</b> a head.
+    </p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <header class="sechead sechead--split">
+      <div>
+        <p class="kicker reveal-up">04 — The room, by the people in it</p>
+        <h2 class="h2" data-split-words>Every one of these was taken by someone sitting there.</h2>
+      </div>
+      <p class="sechead__aside reveal-up" data-delay="1">Drag, scroll, or click any frame to open it.</p>
+    </header>
+  </div>
+
+  <div class="strip" data-dir="1">
+    <div class="strip__track">
+      <figure class="shot" data-img="int-lamps" role="button" tabindex="0" aria-label="Open photo: Cream dome pendant lamps over the counter"><img data-src="int-lamps" alt="Cream dome pendant lamps over the counter"></figure>
+      <figure class="shot" data-img="cof-latte-pastry" role="button" tabindex="0" aria-label="Open photo: Latte art beside a pastry"><img data-src="cof-latte-pastry" alt="Latte art beside a pastry"></figure>
+      <figure class="shot" data-img="int-ffff" role="button" tabindex="0" aria-label="Open photo: The colourful fffff wall inside the café"><img data-src="int-ffff" alt="The colourful fffff wall inside the café"></figure>
+      <figure class="shot" data-img="cof-espresso" role="button" tabindex="0" aria-label="Open photo: Espresso in a red cup"><img data-src="cof-espresso" alt="Espresso in a red cup"></figure>
+      <figure class="shot" data-img="int-wide" role="button" tabindex="0" aria-label="Open photo: Wide view of the café interior"><img data-src="int-wide" alt="Wide view of the café interior"></figure>
+      <figure class="shot" data-img="food-tart" role="button" tabindex="0" aria-label="Open photo: Berry tart on a red plate with coffee"><img data-src="food-tart" alt="Berry tart on a red plate with coffee"></figure>
+      <figure class="shot" data-img="det-chalk" role="button" tabindex="0" aria-label="Open photo: Chalkboard joke about high-pass and low-pass filters"><img data-src="det-chalk" alt="Chalkboard joke about high-pass and low-pass filters"></figure>
+      <figure class="shot" data-img="int-brew" role="button" tabindex="0" aria-label="Open photo: Barista at work under the pendant lamps"><img data-src="int-brew" alt="Barista at work under the pendant lamps"></figure>
+    </div>
+  </div>
+
+  <div class="strip" data-dir="-1">
+    <div class="strip__track">
+      <figure class="shot" data-img="ter-yard" role="button" tabindex="0" aria-label="Open photo: Outdoor seating in the courtyard"><img data-src="ter-yard" alt="Outdoor seating in the courtyard"></figure>
+      <figure class="shot" data-img="matcha-cup" role="button" tabindex="0" aria-label="Open photo: A bright green matcha latte"><img data-src="matcha-cup" alt="A bright green matcha latte"></figure>
+      <figure class="shot" data-img="int-board" role="button" tabindex="0" aria-label="Open photo: Lamps glowing against the chalkboard menu wall"><img data-src="int-board" alt="Lamps glowing against the chalkboard menu wall"></figure>
+      <figure class="shot" data-img="det-tiles" role="button" tabindex="0" aria-label="Open photo: Black and white cross tiling detail"><img data-src="det-tiles" alt="Black and white cross tiling detail"></figure>
+      <figure class="shot" data-img="cof-cortado" role="button" tabindex="0" aria-label="Open photo: A cortado with latte art"><img data-src="cof-cortado" alt="A cortado with latte art"></figure>
+      <figure class="shot" data-img="ext-facade" role="button" tabindex="0" aria-label="Open photo: The café windows seen from the street"><img data-src="ext-facade" alt="The café windows seen from the street"></figure>
+      <figure class="shot" data-img="det-doodle" role="button" tabindex="0" aria-label="Open photo: Chalk doodle of two faces talking on the wall"><img data-src="det-doodle" alt="Chalk doodle of two faces talking on the wall"></figure>
+      <figure class="shot" data-img="food-bun" role="button" tabindex="0" aria-label="Open photo: Coffee beside a warm pastry"><img data-src="food-bun" alt="Coffee beside a warm pastry"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOVED FOR ============ -->
+<section class="loved" id="loved">
+  <div class="wrap loved__grid">
+    <div>
+      <p class="kicker reveal-up">05 — What reviewers keep mentioning</p>
+      <h2 class="h2" data-split-words>Cake, pour-over, matcha — in that order.</h2>
+      <p class="lede reveal-up" data-delay="1">Pulled straight from the topics Google surfaces across 1,090 reviews.</p>
+      <ul class="bars" id="bars">
+        <li data-v="54"><span>Cake</span><i></i><b>54</b></li>
+        <li data-v="13"><span>Matcha</span><i></i><b>13</b></li>
+        <li data-v="10"><span>Pour-over coffee</span><i></i><b>10</b></li>
+        <li data-v="8"><span>Speciality coffee</span><i></i><b>8</b></li>
+        <li data-v="5"><span>Atmospheric café</span><i></i><b>5</b></li>
+        <li data-v="3"><span>Outdoor seating</span><i></i><b>3</b></li>
+      </ul>
+    </div>
+    <figure class="quote reveal-up" data-delay="2">
+      <blockquote>“Great lattes, delicious cakes, and a lovely atmosphere. The raspberry desserts were
+      fresh and full of flavor. A perfect spot for coffee and a sweet treat in Warsaw.”</blockquote>
+      <figcaption><b>Urathida L.</b><span>Google Local Guide · ★★★★★</span></figcaption>
+      <div class="quote__marks" aria-hidden="true">”</div>
+    </figure>
+  </div>
+
+  <div class="wrap tags reveal-up">
+    <span>Great coffee</span><span>Great dessert</span><span>Great tea selection</span>
+    <span>Good for laptops</span><span>Solo dining</span><span>Dogs allowed</span>
+    <span>Vegan options</span><span>Outdoor seating</span><span>Wheelchair accessible</span>
+    <span>Cosy</span><span>Quiet</span><span>Casual</span>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit">
+  <div class="visit__bg"><img data-src="int-glow" alt=""></div>
+  <div class="wrap visit__grid">
+    <div class="visit__card">
+      <p class="kicker">06 — Visit</p>
+      <h2 class="h2 h2--tight" data-split-words>Niemcewicza 3.</h2>
+      <p class="visit__addr">02-022 Warszawa · Stara Ochota<br>Plus code 6XCQ+5C</p>
+
+      <div class="hours" id="hours">
+        <div class="hours__row" data-day="1"><span>Monday</span><b>08:00 — 20:00</b></div>
+        <div class="hours__row" data-day="2"><span>Tuesday</span><b>08:00 — 20:00</b></div>
+        <div class="hours__row" data-day="3"><span>Wednesday</span><b>08:00 — 20:00</b></div>
+        <div class="hours__row" data-day="4"><span>Thursday</span><b>08:00 — 20:00</b></div>
+        <div class="hours__row" data-day="5"><span>Friday</span><b>08:00 — 20:00</b></div>
+        <div class="hours__row" data-day="6"><span>Saturday</span><b>09:00 — 20:00</b></div>
+        <div class="hours__row" data-day="0"><span>Sunday</span><b>10:00 — 20:00</b></div>
+      </div>
+
+      <div class="visit__now"><span class="status status--lg" id="statusPill2"><i></i><b id="statusText2">Checking…</b></span></div>
+
+      <div class="visit__actions">
+        <a class="btn magnetic" href="https://maps.app.goo.gl/BP5w5bQbhf6psGux9" target="_blank" rel="noopener" data-cursor="directions">Get directions ↗</a>
+        <a class="btn btn--ghost magnetic" href="tel:+48783670182" data-cursor="+48">+48 783 670 182</a>
+      </div>
+
+      <ul class="visit__links">
+        <li><a href="https://www.instagram.com/filtrydobrakawa/" target="_blank" rel="noopener">Instagram ↗</a></li>
+        <li><a href="https://www.facebook.com/filtry.dobrakawa/" target="_blank" rel="noopener">Facebook ↗</a></li>
+      </ul>
+    </div>
+
+    <div class="visit__side">
+      <figure class="visit__shot" data-parallax="-30"><img data-src="ext-lane" alt="The lane leading to Filtry Cafe"></figure>
+      <figure class="visit__shot" data-parallax="45"><img data-src="hood-filtry" alt="The historic Warsaw Filtry waterworks nearby"></figure>
+      <p class="visit__cap">Two minutes from the 1886 waterworks that gave the café its name.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__mark" data-split>Filtry</div>
+    <div class="foot__cols">
+      <div><b>Filtry Dobra Kawa</b><p>Juliana Ursyna Niemcewicza 3<br>02-022 Warszawa, Poland</p></div>
+      <div><b>Hours</b><p>Mon–Fri 08–20<br>Sat 09–20 · Sun 10–20</p></div>
+      <div><b>Say hello</b><p><a href="tel:+48783670182">+48 783 670 182</a><br><a href="https://www.instagram.com/filtrydobrakawa/" target="_blank" rel="noopener">@filtrydobrakawa</a></p></div>
+    </div>
+    <div class="foot__base">
+      <span>© <span id="yr">2026</span> Filtry Cafe · Warszawa</span>
+      <span>Speciality since 2007</span>
+    </div>
+  </div>
+</footer>
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lbox" id="lbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="lbox__close" id="lboxClose" aria-label="Close">✕</button>
+  <button class="lbox__nav lbox__nav--prev" id="lboxPrev" aria-label="Previous">‹</button>
+  <button class="lbox__nav lbox__nav--next" id="lboxNext" aria-label="Next">›</button>
+  <figure class="lbox__fig"><img id="lboxImg" alt=""></figure>
+  <div class="lbox__count" id="lboxCount"></div>
+</div>
+
+<script src="assets/js/lqip.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
